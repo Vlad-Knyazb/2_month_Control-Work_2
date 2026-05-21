@@ -1,0 +1,53 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #000000;
+    padding: 15px;
+    margin: 0;
+}
+form {
+    background: #a31111;
+    padding: 30px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+label {
+    display: block;
+    margin: 10px 0 4px;
+    font-size: 15px;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #000000;
+    border-radius: 10px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+input:hover, select:hover, textarea:hover {
+    border-color: #c29393;
+}
+input:focus, select:focus, textarea:focus {
+    border-color: #da867a;
+    outline: none;
+}
+textarea {
+    min-height: 80px;
+}
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background: #eb481f;
+    color: #000000;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background: #732105;
+}
